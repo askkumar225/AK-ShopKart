@@ -7,7 +7,7 @@ export const Products = () => {
   return (
     <div className="container py-5 ">
 
-      <h1 className="text-center mb-4">
+      <h1 className="text-center mb-4 mt-3">
         Our Products
       </h1>
 

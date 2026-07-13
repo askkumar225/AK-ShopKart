@@ -1,5 +1,5 @@
 import { useDispatch, useSelector } from "react-redux";
-import { increment, decrement, removecart,} from "../Redux/Cart/CartSlice";
+import { increment, decrement, removecart, } from "../Redux/Cart/CartSlice";
 
 export const Cart = () => {
 
@@ -28,7 +28,7 @@ export const Cart = () => {
   return (
     <div className="container mt-5 mb-5">
 
-      <h1 className="text-center mb-4">
+      <h1 className="text-center mt-5 mb-4 fw-bold fs-1">
         My Cart
       </h1>
 
@@ -66,18 +66,18 @@ export const Cart = () => {
             <div className="col-md-3">
 
               <button className="btn btn-success m-1" onClick={() =>
-                  dispatch(increment(item.id))
-                }>+
+                dispatch(increment(item.id))
+              }>+
               </button>
 
               <button className="btn btn-danger m-1" onClick={() =>
-                  dispatch(decrement(item.id))
-                }>-
+                dispatch(decrement(item.id))
+              }>-
               </button>
               <br />
               <button className="btn btn-dark mt-2" onClick={() =>
-                  dispatch(removecart(item.id))
-                }
+                dispatch(removecart(item.id))
+              }
               >
                 Remove
               </button>

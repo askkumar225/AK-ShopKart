@@ -6,3 +6,27 @@
     margin-top: 0px;
     padding-top: 20px;
 }
+
+.footer{
+    background:#081229;
+}
+
+.footer-link{
+    color:white;
+    text-decoration:none;
+}
+
+.footer-link:hover{
+    color:#ffc107;
+}
+
+.social-icon{
+    color:white;
+    font-size:24px;
+    text-decoration:none;
+    
+}
+
+.social-icon:hover{
+    color:#ffc107;
+}

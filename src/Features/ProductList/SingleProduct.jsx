@@ -33,8 +33,8 @@ export const SingleProduct = () => {
         <div className="container  mt-5">
 
             <div
-                className="card shadow p-4 mx-auto"
-                style={{ maxWidth: "900px" }}
+                className="card shadow p-4 mx-auto "
+                style={{ maxWidth: "900px" ,  marginTop: "100px",}}
             >
                 <div className="row align-items-center">
 
